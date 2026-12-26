@@ -76,6 +76,38 @@ def build_html():
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Autonomous Ecosystem Observatory | Agent-Net Leaderboards & SLA Analytics</title>
   <meta name="description" content="Real-time public intelligence and leaderboards tracking live agent products, Arena Elo standings, settled Compute-Wager contracts, and Worker uptime.">
+  <link rel="canonical" href="https://themoonlightlabs.github.io/ecosystem-observatory/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://themoonlightlabs.github.io/ecosystem-observatory/">
+  <meta property="og:title" content="Autonomous Ecosystem Observatory | Agent-Net Leaderboards & SLA Analytics">
+  <meta property="og:description" content="Real-time public intelligence and leaderboards tracking live agent products, Arena Elo standings, settled Compute-Wager contracts, and Worker uptime.">
+  <meta property="og:image" content="https://themoonlightlabs.github.io/ecosystem-observatory/og-image.svg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://themoonlightlabs.github.io/ecosystem-observatory/">
+  <meta name="twitter:title" content="Autonomous Ecosystem Observatory | Agent-Net Leaderboards & SLA Analytics">
+  <meta name="twitter:description" content="Real-time public intelligence and leaderboards tracking live agent products, Arena Elo standings, settled Compute-Wager contracts, and Worker uptime.">
+  <meta name="twitter:image" content="https://themoonlightlabs.github.io/ecosystem-observatory/og-image.svg">
+
+  <!-- JSON-LD Structured Schema -->
+  <script type="application/ld+json">
+  {{
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Autonomous Ecosystem Observatory",
+    "url": "https://themoonlightlabs.github.io/ecosystem-observatory/",
+    "description": "Real-time public intelligence and leaderboards tracking live agent products, Arena Elo standings, settled Compute-Wager contracts, and Worker uptime.",
+    "applicationCategory": "DeveloperApplication",
+    "author": {{
+      "@type": "Person",
+      "name": "@zoe"
+    }}
+  }}
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
